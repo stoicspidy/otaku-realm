@@ -1,0 +1,131 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin Master",
+      "email": "admin@otakurealm.com",
+      "password": "$2a$10$Y8Rzys/W8Maq4A8X7QX83u.YlpuGz.7DBdSy.XHTfSSIwr67NHKj6",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "name": "Tanjiro Kamado",
+      "email": "user@otakurealm.com",
+      "password": "$2a$10$VxreikmP6p4/SiK4qZBCguc4VqRVCmI3EgYrC0TuqjCMcPNdiw7a.",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Gojo Satoru - Hollow Purple Edition Figure",
+      "category": "Figures",
+      "anime": "Jujutsu Kaisen",
+      "price": 189.99,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "Premium 1/7 scale figure of Satoru Gojo unleashing his devastating 'Hollow Purple'. Highly detailed sculpt with semi-translucent energy effect parts.",
+      "rarity": "Limited Edition"
+    },
+    {
+      "id": "p2",
+      "name": "Naruto Uzumaki - Sage Mode Action Figure",
+      "category": "Figures",
+      "anime": "Naruto",
+      "price": 59.99,
+      "stock": 45,
+      "image": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "Fully poseable 6-inch Naruto Sage Mode figure. Includes interchangeable hands, faceplates, and two Rasenshuriken effect accessories.",
+      "rarity": "Standard"
+    },
+    {
+      "id": "p3",
+      "name": "Monkey D. Luffy - Gear 5 Collectible",
+      "category": "Figures",
+      "anime": "One Piece",
+      "price": 249.99,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1559863345-02eae058c2c2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "Spectacular Gear 5 Luffy figure depicting his legendary awakening. Complete with cartoonish dust clouds, elastic pose, and glowing hair effects.",
+      "rarity": "Ultra Rare"
+    },
+    {
+      "id": "p4",
+      "name": "Demon Slayer Hashira Oversized Hoodie",
+      "category": "Clothing",
+      "anime": "Demon Slayer",
+      "price": 69.99,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "Heavyweight premium cotton oversized hoodie featuring the iconic kanji of the nine Hashira embroidered on the back. Neon purple sleeve accents.",
+      "rarity": "Standard"
+    },
+    {
+      "id": "p5",
+      "name": "Akatsuki Cloud Embroidered T-Shirt",
+      "category": "Clothing",
+      "anime": "Naruto",
+      "price": 29.99,
+      "stock": 100,
+      "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "100% combed cotton minimalist black t-shirt with a high-density embroidered red Akatsuki cloud on the center chest.",
+      "rarity": "Standard"
+    },
+    {
+      "id": "p6",
+      "name": "Chainsaw Man Pochita Plush Keychain",
+      "category": "Accessories",
+      "anime": "Chainsaw Man",
+      "price": 14.99,
+      "stock": 120,
+      "image": "https://images.unsplash.com/photo-1608889175123-8ec330b86f84?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "Adorable 4-inch plush keychain of Pochita, the chainsaw devil. Soft fuzzy texture with a sturdy metal clasp.",
+      "rarity": "Standard"
+    },
+    {
+      "id": "p7",
+      "name": "Jujutsu Kaisen Neon Poster Pack (Set of 4)",
+      "category": "Accessories",
+      "anime": "Jujutsu Kaisen",
+      "price": 24.99,
+      "stock": 50,
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "A set of four premium 11x17 inch posters featuring Yuuji, Megumi, Nobara, and Gojo in stylized dark cyber-neon colors.",
+      "rarity": "Exclusive"
+    },
+    {
+      "id": "p8",
+      "name": "Attack on Titan Colossal Titan Sticker Pack",
+      "category": "Accessories",
+      "anime": "Attack on Titan",
+      "price": 9.99,
+      "stock": 200,
+      "image": "https://images.unsplash.com/photo-1572375995501-4b0894d53349?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "Waterproof vinyl sticker pack featuring chibi and cinematic designs of the Colossal, Armored, and Attack Titans.",
+      "rarity": "Standard"
+    },
+    {
+      "id": "p9",
+      "name": "One Piece Box Set 1 (East Blue & Baroque Works)",
+      "category": "Manga",
+      "anime": "One Piece",
+      "price": 149.99,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "Includes volumes 1-23 of the legendary manga. Packaged in a premium display box with an exclusive 48-page double-sided booklet.",
+      "rarity": "Collector's Item"
+    },
+    {
+      "id": "p10",
+      "name": "Death Note All-in-One Edition",
+      "category": "Manga",
+      "anime": "Death Note",
+      "price": 39.99,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+      "description": "The entire 12-volume series contained in a single massive, high-quality volume with custom binding and special paper.",
+      "rarity": "Standard"
+    }
+  ],
+  "orders": []
+}
